@@ -26,8 +26,8 @@ export const Projects = () => {
         }}
       >
         <SectionHeading
-          heading="My Projects"
-          content="Projects I worked on. Each of them containing its own case study."
+          heading="Other small projects"
+          content="Work I pursued to expand my skills and hands-on knowledge."
         />
       </motion.div>
       <div className="flex flex-col gap-7 md:flex-row">

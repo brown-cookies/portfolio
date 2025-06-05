@@ -1,13 +1,13 @@
 import { env } from '@/env.mjs';
 
 export const siteConfig = {
-  title: 'Michał Skolak | Front-end developer',
+  title: 'Mielle Almedejar | Fullstack Developer',
   description:
-    "Hello, I'm Michał. I am front-end developer from Poland. I enjoy building sites and apps. My focus is React (Next.js).",
+    "I'm Mielle Almedejar, a fullstack developer primarily focusing on back-end development.",
   keywords: [
-    'Michał Skolak',
-    'Front-end developer',
-    'Poland',
+    'Mielle Almedejar',
+    'Fullstack developer',
+    'Philippines',
     'React',
     'Next.js',
     'Web development',
@@ -25,6 +25,8 @@ export const siteConfig = {
     'Code',
     'Programming',
     'Tech enthusiast',
+    'Work',
+    'Commission',
   ],
   url: env.SITE_URL || 'https://example.com',
   googleSiteVerificationId: env.GOOGLE_SITE_VERIFICATION_ID || '',

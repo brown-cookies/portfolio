@@ -4,10 +4,28 @@ import { motion } from 'framer-motion';
 import Link from 'next/link';
 
 import { Button } from '@/components/button';
+import { ContainerTextFlip } from '@/components/container-text-flip';
 import { Icons } from '@/components/icons';
+import { Button as MovingButton } from '@/components/moving-border';
 import { useSectionInView } from '@/hooks/use-section-in-view';
 
 export const Intro = () => {
+  const words = [
+    {
+      text: 'Hi!',
+    },
+    {
+      text: "I'm",
+    },
+    {
+      text: 'Mielle',
+      className: 'text-blue-500 dark:text-blue-500',
+    },
+    {
+      text: 'Almedejar',
+      className: 'text-blue-500 dark:text-blue-500',
+    },
+  ];
   const { ref } = useSectionInView('Home');
 
   return (
@@ -40,11 +58,11 @@ export const Intro = () => {
         animate={{ opacity: 1, y: 0 }}
         className="font-heading max-w-3xl text-4xl font-extrabold md:text-5xl"
       >
-        Hi I&#39;m a{' '}
-        <span className="bg-gradient-to-r from-rose-700 to-pink-600 bg-clip-text text-transparent">
-          Frontend
+        Hi I&#39;m{' '}
+        <span className="bg-gradient-to-r from-fuchsia-700 to-violet-600 bg-clip-text text-transparent">
+          Mielle Almedejar
         </span>{' '}
-        developer creating modern web apps.
+        a Fullstack developer creating modern web apps.
       </motion.h1>
       <motion.p
         initial={{ opacity: 0, y: 100 }}
@@ -65,16 +83,23 @@ export const Intro = () => {
         }}
         className="flex flex-row gap-2"
       >
-        <Button asChild size="lg">
-          <Link href="#contact">
-            Get in touch <Icons.arrowRight className="ml-2 size-4" />
-          </Link>
-        </Button>
-        <Button variant="outline" size="lg" className="hidden sm:flex" asChild>
+        <MovingButton
+          size="lg"
+          className="border-indigo-800 bg-indigo-950/[0.8]"
+        >
+          <Link href="#contact">Get in touch</Link>
+          <Icons.arrowRight className="ml-2 size-4" />
+        </MovingButton>
+        <MovingButton
+          variant="outline"
+          size="lg"
+          className="hidden border-indigo-800 bg-indigo-950/[0.8] sm:flex"
+        >
           <a href="/michalskolak.pdf" download>
-            Download CV <Icons.download className="ml-2 size-4" />
+            Download CV
           </a>
-        </Button>
+          <Icons.download className="ml-2 size-4" />
+        </MovingButton>
         <Button variant="outline" size="icon" asChild>
           <Link
             href="https://www.linkedin.com/in/micha%C5%82-skolak-06905524b"
