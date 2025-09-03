@@ -17,7 +17,7 @@ export default function Background() {
   }, []);
 
   // Reduce particle count on mobile
-  const particleCount = isMobile ? 5 : 12;
+  const particleCount = isMobile ? 5 : 24;
 
   // Reduce animation complexity on mobile
   const animationConfig = isMobile
@@ -27,7 +27,7 @@ export default function Background() {
   return (
     <div className="fixed inset-0 -z-10 overflow-hidden">
       {/* Base gradient background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-white to-purple-50 dark:from-gray-900 dark:via-gray-800 dark:to-black" />
+      <div className="absolute inset-0 bg-gradient-to-br from-blue-50 via-white to-purple-50 dark:from-zinc-900 dark:via-zinc-800 dark:to-zinc-950" />
 
       {/* Animated gradient orbs - reduced blur on mobile */}
       <motion.div
@@ -55,7 +55,7 @@ export default function Background() {
       />
 
       <motion.div
-        className={`absolute right-1/4 top-3/4 size-80 rounded-full bg-gradient-to-r from-cyan-300/15 to-blue-400/15 dark:from-cyan-400/25 dark:to-blue-500/25 ${
+        className={`absolute right-1/4 top-3/4 size-80 rounded-full bg-gradient-to-r from-stone-300/15 to-blue-400/15 dark:from-slate-400/25 dark:to-stone-500/25 ${
           isMobile ? 'blur-lg' : 'blur-3xl'
         }`}
         animate={
@@ -80,27 +80,43 @@ export default function Background() {
       />
 
       {!isMobile && (
-        <motion.div
-          className="absolute right-1/3 top-1/2 size-72 rounded-full bg-gradient-to-r from-purple-400/15 to-pink-400/15 blur-3xl dark:from-purple-500/20 dark:to-pink-500/20"
-          animate={{
-            x: [0, 120, 0],
-            y: [0, -80, 0],
-            scale: [1, 1.3, 1],
-          }}
-          transition={{
-            duration: 12,
-            repeat: Infinity,
-            repeatType: 'reverse',
-          }}
-          style={{ willChange: 'transform' }}
-        />
+        <>
+          <motion.div
+            className="left-1/5 absolute bottom-1/2 size-72 rounded-full bg-gradient-to-r from-slate-400/15 to-stone-400/15 blur-3xl dark:from-slate-500/20 dark:to-stone-500/20"
+            animate={{
+              x: [0, 120, 0],
+              y: [0, -80, 0],
+              scale: [1, 1.3, 1],
+            }}
+            transition={{
+              duration: 12,
+              repeat: Infinity,
+              repeatType: 'reverse',
+            }}
+            style={{ willChange: 'transform' }}
+          />
+          <motion.div
+            className="top-1/5 absolute right-1/4 size-72 rounded-full bg-gradient-to-r from-slate-400/15 to-stone-400/15 blur-3xl dark:from-slate-500/20 dark:to-stone-500/20"
+            animate={{
+              x: [0, 120, 0],
+              y: [0, -80, 0],
+              scale: [1, 1.3, 1],
+            }}
+            transition={{
+              duration: 12,
+              repeat: Infinity,
+              repeatType: 'reverse',
+            }}
+            style={{ willChange: 'transform' }}
+          />
+        </>
       )}
 
       {/* Reduced floating particles */}
       {Array.from({ length: particleCount }).map((_, i) => (
         <motion.div
           key={i}
-          className="absolute size-1 rounded-full bg-blue-400/60"
+          className="absolute size-1 rounded-full bg-slate-400/60"
           style={{
             left: `${Math.random() * 100}%`,
             top: `${Math.random() * 100}%`,

@@ -83,7 +83,7 @@ export function AboutMeBento() {
           <motion.div variants={itemVariants} className="lg:col-span-8">
             <div className="space-y-6 md:space-y-8">
               {/* Introduction Card */}
-              <div className="relative rounded-2xl border border-white/30 bg-gradient-to-br from-white/90 to-white/50 p-4 shadow-2xl backdrop-blur-xl md:rounded-3xl md:p-6 lg:p-8 dark:border-gray-700/40 dark:from-gray-800/90 dark:to-gray-900/50">
+              <div className="relative rounded-2xl border border-white/30 bg-gradient-to-br from-white/90 to-white/50 p-4 shadow-2xl backdrop-blur-xl md:rounded-3xl md:p-6 lg:p-8 dark:border-gray-700/40 dark:from-zinc-800/90 dark:to-zinc-900/50">
                 {/* Decorative Elements */}
                 <div className="absolute right-4 top-4 size-3 animate-pulse rounded-full bg-green-400 md:right-6 md:top-6 md:size-4"></div>
                 <div className="absolute right-10 top-4 size-2 animate-pulse rounded-full bg-blue-400 delay-300 md:right-14 md:top-6 md:size-3"></div>
@@ -177,7 +177,7 @@ export function AboutMeBento() {
                 <motion.div
                   variants={itemVariants}
                   whileHover={{ scale: 1.02, y: -5 }}
-                  className="flex flex-col rounded-xl border border-blue-200/50 bg-gradient-to-br from-blue-50/80 to-blue-100/50 p-4 shadow-xl backdrop-blur-sm md:rounded-2xl md:p-6 dark:border-blue-800/30 dark:from-blue-950/30 dark:to-blue-900/20"
+                  className="flex flex-col rounded-xl border border-blue-200/50 bg-gradient-to-br from-blue-50/80 to-blue-100/50 p-4 shadow-xl backdrop-blur-sm md:rounded-2xl md:p-6 dark:border-blue-800/30 dark:from-stone-950/30 dark:to-stone-900/20"
                 >
                   <div className="mb-3 flex items-start gap-3 md:mb-4 md:gap-4">
                     <div className="rounded-lg bg-blue-500 p-2 shadow-lg md:rounded-xl md:p-3">
@@ -221,7 +221,7 @@ export function AboutMeBento() {
                 <motion.div
                   variants={itemVariants}
                   whileHover={{ scale: 1.02, y: -5 }}
-                  className="flex flex-col rounded-xl border border-green-200/50 bg-gradient-to-br from-green-50/80 to-green-100/50 p-4 shadow-xl backdrop-blur-sm md:rounded-2xl md:p-6 dark:border-green-800/30 dark:from-green-950/30 dark:to-green-900/20"
+                  className="flex flex-col rounded-xl border border-green-200/50 bg-gradient-to-br from-green-50/80 to-green-100/50 p-4 shadow-xl backdrop-blur-sm md:rounded-2xl md:p-6 dark:border-green-800/30 dark:from-zinc-950/30 dark:to-zinc-900/20"
                 >
                   <div className="mb-3 flex items-start gap-3 md:mb-4 md:gap-4">
                     <div className="rounded-lg bg-green-500 p-2 shadow-lg md:rounded-xl md:p-3">
@@ -271,7 +271,7 @@ export function AboutMeBento() {
             className="mt-6 space-y-6 lg:col-span-4 lg:mt-0"
           >
             {/* Contact Card */}
-            <div className="rounded-2xl border border-white/30 bg-gradient-to-br from-purple-50/90 to-pink-50/90 p-6 shadow-xl backdrop-blur-sm dark:border-gray-700/40 dark:from-purple-950/30 dark:to-pink-950/30">
+            <div className="rounded-2xl border border-white/30 bg-gradient-to-br from-purple-50/90 to-pink-50/90 p-6 shadow-xl backdrop-blur-sm dark:border-gray-700/40 dark:from-zinc-950/30 dark:to-stone-950/30">
               <h4 className="mb-6 flex items-center gap-2 font-bold text-gray-900 dark:text-white">
                 <Icon
                   icon="solar:chat-round-dots-bold"
@@ -344,7 +344,7 @@ export function AboutMeBento() {
             </div>
 
             {/* Achievement Highlights */}
-            <div className="rounded-2xl border border-white/30 bg-gradient-to-br from-amber-50/90 to-yellow-50/90 p-6 shadow-xl backdrop-blur-sm dark:border-gray-700/40 dark:from-amber-950/30 dark:to-yellow-950/30">
+            <div className="rounded-2xl border border-white/30 bg-gradient-to-br from-amber-50/90 to-yellow-50/90 p-6 shadow-xl backdrop-blur-sm dark:border-gray-700/40 dark:from-zinc-950/30 dark:to-stone-950/30">
               <h4 className="mb-6 flex items-center gap-2 font-bold text-gray-900 dark:text-white">
                 <Icon
                   icon="solar:cup-star-bold"
@@ -394,7 +394,7 @@ export function AboutMeBento() {
             </div>
 
             {/* Available for Hire */}
-            <div className="rounded-2xl border border-white/30 bg-gradient-to-br from-emerald-50/90 to-cyan-50/90 p-6 shadow-xl backdrop-blur-sm dark:border-gray-700/40 dark:from-emerald-950/30 dark:to-cyan-950/30">
+            <div className="rounded-2xl border border-white/30 bg-gradient-to-br from-emerald-50/90 to-cyan-50/90 p-6 shadow-xl backdrop-blur-sm dark:border-gray-700/40 dark:from-zinc-950/30 dark:to-stone-950/30">
               <h4 className="mb-6 flex items-center gap-2 font-bold text-gray-900 dark:text-white">
                 <Icon
                   icon="solar:rocket-bold"
