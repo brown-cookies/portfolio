@@ -16,7 +16,7 @@ const HomePage = async () => {
     <>
       <div className="relative min-h-screen text-gray-900 dark:text-white">
         {/* Background */}
-        <Background />
+        {/* <Background /> */}
 
         <div className="container mx-auto flex max-w-6xl flex-col items-center px-6">
           <Header />

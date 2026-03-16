@@ -11,6 +11,7 @@ import { Button } from '@/components/button';
 import { Icons } from '@/components/icons';
 import { SectionHeading } from '@/components/section-heading';
 import { useSectionInView } from '@/hooks/use-section-in-view';
+import { socials } from '@/lib/data';
 import { formSchema, TFormSchema } from '@/lib/form-schema';
 import { cn } from '@/lib/utils';
 
@@ -61,9 +62,7 @@ export const Contact = () => {
               className="text-muted-foreground hover:text-foreground h-fit p-0 font-medium underline transition-colors"
               asChild
             >
-              <Link href="mailto:skolakmichal1@gmail.com">
-                skolakmichal1@gmail.com
-              </Link>
+              <Link href={`mailto:${socials.gmail}`}>{socials.gmail}</Link>
             </Button>{' '}
             or through this form.
           </>

@@ -1,5 +1,14 @@
 import { Icons } from '@/components/icons';
 
+export const socials = {
+  gmail: 'jesimielalmedejar1018@gmail.com',
+  facebook: 'https://www.facebook.com/mielle018',
+  instagram: 'https://www.instagram.com/jmie__lle',
+  twitter: '',
+  github: 'https://github.com/brown-cookies',
+  linkedin: '',
+};
+
 export const links = [
   {
     name: 'Home',
